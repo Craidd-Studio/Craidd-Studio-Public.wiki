@@ -1,90 +1,43 @@
 # Welcome to Craidd Studio
 
-**Craidd Studio** is an open-source, Linux-first polyglot IDE built around a solution-first development philosophy.
+**Open-source · Linux-first · Polyglot IDE · Early Alpha**
 
-Bring multiple projects and languages together in one solution, while giving each running application its own IDE window, configuration and debugging session.
+Craidd Studio brings multiple projects and languages into one solution while
+giving each running application its own IDE window, configuration and debugging
+session. The solution declares how projects work together; their installed
+ecosystem tools remain responsible for compiling, running and debugging them.
 
-Craidd Studio is currently in **early alpha**, with active development towards its first public alpha release.
+## Start here
 
-## What Makes Craidd Studio Different?
+| Guide | What you can do |
+| --- | --- |
+| [Getting Started](Getting-Started) | Install prerequisites, launch from source and choose a first workflow |
+| [Solutions and Projects](Solutions-and-Projects) | Create a template project or declare existing code |
+| [Editing and Markdown](Editing-and-Markdown) | Edit source, use split view and work with Markdown documents |
+| [Language Intelligence](Language-Intelligence) | Configure Rust language intelligence and navigate external source |
+| [Linked Windows](Linked-Windows) | Keep independent sessions and coordinate multi-project launches |
+| [Debugging and LDI](Debugging-and-LDI) | Inspect threads, Watch expressions and supported native calls |
+| [Profiling and Analysis](Profiling-and-Analysis) | Explore process/Gold profiling, snapshots, CSV metrics and CPU sampling |
+| [Unity Development](Unity-Development) | Try the native profiling fixture and understand managed-attach limits |
+| [Troubleshooting](Troubleshooting) | Diagnose tools, source conflicts, stale diagnostics and incomplete captures |
+| [Release Status and Roadmap](Release-Status-and-Roadmap) | Separate implemented features from release qualification and future work |
+| [Contributing](Contributing) | Submit focused changes and useful testing evidence |
 
-### Solution-First Development
+## Current status
 
-Organise Rust, C#, C++ and other supported projects within a shared `.cln` solution.
+The source includes Rust language intelligence, C#/Rust/C++ debugger workflows,
+linked windows, the template wizard, native profiling and analysis. Some paths
+remain experimental and acceptance is incomplete. The current local package is
+an internal debug build, not a qualified public binary release.
 
-Each project maintains its own build, run and debugging configurations, allowing different languages and applications to work together.
+Linux is the development target. Arch Linux/GNOME and isolated Xvfb are recorded
+test environments; other systems need their own checks. Windows/macOS support
+is not promised by this wiki.
 
-### Linked Windows
-
-Open multiple IDE windows connected to the same solution.
-
-Each window can maintain its own project, debugger and execution context, while coordinated Gold controls help manage workflows spanning multiple applications.
-
-### Debugging & Live Driver Injection (LDI)
-
-Explore native and managed debugging using external debugger adapters.
-
-Live Driver Injection provides an experimental approach to examining managed-to-native calls through linked debugging sessions, without replacing the original application's result.
-
-### Profiling & Performance Analysis
-
-Inspect process performance through CPU and memory monitoring, Gold profiling ranges, recording scopes, snapshots and supported Linux performance analysis tools.
-
-### Language Intelligence
-
-Rust IntelliSense is integrated through `rust-analyzer`, providing diagnostics, completion, navigation, hover information and symbol support.
-
-Additional language integrations remain under development.
-
-### Unity Development
-
-Explore Unity Editor and Player workflows, including native target discovery, profiling and experimental managed C# debugging.
-
-Some Unity capabilities remain experimental and subject to documented limitations.
+[Technical documentation](https://github.com/Craidd-Studio/Craidd-Studio-Public/tree/master/docs) ·
+[Source repository](https://github.com/Craidd-Studio/Craidd-Studio-Public) · [Issues](https://github.com/Craidd-Studio/Craidd-Studio-Public/issues)
 
 ---
 
-## Documentation
-
-This Wiki will gradually provide guides for:
-
-- **Getting Started** — Installation, prerequisites and first launch.
-- **Solutions & Projects** — Creating and managing projects.
-- **Linked Windows** — Coordinating multi-project development.
-- **Debugging & LDI** — Debugger workflows and cross-language inspection.
-- **Profiling** — Performance monitoring and analysis.
-- **Language Intelligence** — Configuring language servers.
-- **Unity Development** — Unity debugging and profiling workflows.
-- **Troubleshooting** — Common problems and known limitations.
-
-Until these guides are available, refer to the repository's existing documentation.
-
-[[View Technical Documentation](https://github.com/Craidd-Studio/Craidd-Studio-Public/tree/main/docs)](https://github.com/Craidd-Studio/Craidd-Studio-Public/tree/main/docs)
-
-## Current Development Status
-
-Craidd Studio is in early alpha development.
-
-The source tree includes functional and experimental features, but not all workflows have completed public-release acceptance.
-
-**Platform focus:** Linux
-
-**Reported testing:** Arch Linux (GNOME/Wayland) and ChromeOS.
-
-Windows support and additional Linux distribution testing are future development targets.
-
-[[View Current Release Status](https://github.com/Craidd-Studio/Craidd-Studio-Public/blob/main/docs/releases/README.md)](https://github.com/Craidd-Studio/Craidd-Studio-Public/blob/main/docs/releases/README.md)
-
-## Contributing to Craidd Studio
-
-Craidd Studio welcomes developers, testers, designers and technical writers.
-
-Contributions may include code, documentation, bug reports, testing evidence and design proposals.
-
-Well-documented contributions help maintain the project's architecture and code quality.
-
-[[Visit the GitHub Repository](https://github.com/Craidd-Studio/Craidd-Studio-Public)](https://github.com/Craidd-Studio/Craidd-Studio-Public)
-
----
-
-**Craidd Studio — Bringing development together.**
+*Last updated: 17 November 2026. Author(s): ShinkuKira21.*
+*This document is a record.*
